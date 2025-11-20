@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+media
+.vscode/
+.idea
+.env
+.venv
+.pytest_cache
+.DS_Store
